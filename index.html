@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sua Empresa | Modelo de site profissional</title>
+<meta name="claude:search" content="Modelo de landing page em português para uma empresa de serviços fictícia, com preços de exemplo, formulário de orçamento e envio pelo WhatsApp. Tem três estilos de cores para escolher.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8f7;--card:#fff;--tx:#122b2c;--p:#0f4c4a;--a:#ffc233;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+:root[data-s="b"]{--p:#3b2a78;--a:#ff9f7a}:root[data-s="c"]{--p:#17191c;--a:#d8b36a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1718;--card:#172324;--tx:#e8f1f0}}
+:root[data-theme=dark]{--bg:#0e1718;--card:#172324;--tx:#e8f1f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+section,header,footer{padding:48px max(20px,calc(50% - 480px))}h1{font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.02;margin:24px 0}h2{font-size:1.9rem;line-height:1.15;margin:0 0 20px}
+header{background:var(--p);color:#fff;min-height:80vh}
+h1 span{display:block;animation:in .9s 2.5s both}h1 span:nth-child(2){animation:zoom 1s 2.85s both}h1 span:nth-child(3){animation:side 1s 3.2s both}
+.intro{position:fixed;inset:0;z-index:9;background:var(--p);color:#fff;display:grid;place-content:center;text-align:center;padding:24px;cursor:pointer;animation:out .6s 2.6s forwards}.intro b{font-size:2.6rem;animation:zoom 1s both}.intro span{animation:in .8s .7s both}
+@keyframes out{to{opacity:0;visibility:hidden}}@media(prefers-reduced-motion:reduce){.intro{display:none}}
+svg.art{width:100%;height:auto;border-radius:14px;background:var(--p);display:block}figure{margin:0}figcaption{font-weight:700;margin-top:6px}details{background:var(--card);border-radius:10px;padding:14px;margin-bottom:8px}summary{font-weight:700;cursor:pointer}.n b{font-size:2.2rem;display:block}
+@keyframes in{from{opacity:0;transform:translateY(40px)}}@keyframes zoom{from{opacity:0;transform:scale(.7)}}@keyframes side{from{opacity:0;transform:translateX(-60px);filter:blur(8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.btn{display:inline-block;background:var(--a);color:#14201f;border:0;border-radius:40px;padding:14px 26px;font:700 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.c{background:var(--card);border-radius:14px;padding:20px}.c h3{margin:0}.c b.v{font-size:1.6rem;display:block;margin:8px 0}
+.ph{height:150px;border-radius:14px;background:linear-gradient(135deg,var(--p),var(--a));color:#fff;display:flex;align-items:end;padding:14px;font-weight:700}
+.s button{background:none;color:#fff;border:1px solid #fff8;border-radius:20px;padding:6px 14px;margin:4px 4px 0 0;font-family:inherit}
+form{display:grid;gap:12px;max-width:560px}label{display:grid;gap:4px;font-weight:700}input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #8886;background:var(--card);color:var(--tx);font:inherit}
+.ck{display:flex;gap:8px;font-weight:400}.ck input{width:auto}
+.wa{position:fixed;right:16px;bottom:0;margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#06240f;box-shadow:0 4px 14px #0005}
+footer{font-size:.85rem;padding-bottom:100px}footer a{color:inherit}
+</style></head><body>
+<div class="intro" onclick="this.remove()"><b>◆ Sua Empresa</b><span>Cuidamos do serviço. Você aproveita o resultado.</span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="p" viewBox="0 0 80 110"><circle cx="40" cy="28" r="17" fill="#f2c09a"/><path d="M21 25a19 19 0 0 1 38 0z" style="fill:var(--a)"/><path d="M10 110V75q0-27 30-27t30 27v35z" fill="#fff"/><path d="M26 68h28v42H26z" style="fill:var(--a)"/></symbol></svg>
+<header>
+<strong>◆ Sua Empresa</strong>
+<h1><span>Seu serviço</span><span>bem feito,</span><span>sem dor de cabeça.</span></h1>
+<p>Atendimento rápido, preço claro e equipe de confiança. Peça seu orçamento em 1 minuto.</p>
+<a class="btn" href="#orc">Quero meu orçamento</a>
+<p class="s">Escolha um estilo:<br><button onclick="st('a')">Moderno</button><button onclick="st('b')">Criativo</button><button onclick="st('c')">Elegante</button></p>
+</header>
+<section><h2>Prazer, somos a Sua Empresa</h2><div class="g"><div><p>Nascemos para acabar com atraso, preço confuso e serviço pela metade. Ouvimos o que você precisa, explicamos o valor antes e cuidamos do seu espaço como se fosse nosso.</p><a class="btn" href="#orc">Falar sobre meu projeto</a></div>
+<svg class="art" viewBox="0 0 300 200" role="img" aria-label="Ilustração da equipe"><circle cx="150" cy="100" r="85" fill="#fff2"/><use href="#p" x="30" y="80" width="88" height="121"/><use href="#p" x="182" y="80" width="88" height="121"/><use href="#p" x="96" y="50" width="108" height="150"/></svg></div>
+<div class="g n" style="margin-top:24px"><div><b>+500</b>serviços entregues*</div><div><b>4,9 ★</b>nota dos clientes*</div><div><b>8 anos</b>de experiência*</div></div><small>*Números de exemplo.</small></section>
+<section><h2>Como funciona</h2><div class="g"><div class="c"><h3>1. Você pede</h3>Preencha o formulário em 1 minuto.</div><div class="c"><h3>2. Confirmamos</h3>Combinamos valor, data e horário pelo WhatsApp.</div><div class="c"><h3>3. Entregamos</h3>Fazemos o serviço e revisamos com você.</div></div></section>
+<section><h2>Benefícios que você sente</h2><div class="g">
+<div class="c"><h3>Orçamento sem compromisso</h3>Você sabe o valor antes de decidir.</div>
+<div class="c"><h3>Horário combinado</h3>Você escolhe o dia que cabe na sua rotina.</div>
+<div class="c"><h3>Garantia do serviço</h3>Se algo não ficou certo, voltamos para resolver.</div><div class="c"><h3>Menos preocupação</h3>Um só contato do pedido à entrega.</div><div class="c"><h3>Limpeza no final</h3>Seu espaço pronto para usar.</div><div class="c"><h3>Pagamento facilitado</h3>Pix ou cartão, combinado antes.</div></div></section>
+<section><h2>Serviços e preços</h2><div class="g">
+<div class="c"><h3>Essencial</h3><b class="v">a partir de R$ 150</b>Visita, diagnóstico e pequenos reparos.</div>
+<div class="c"><h3>Completo</h3><b class="v">a partir de R$ 390</b>Execução completa com acabamento.</div>
+<div class="c"><h3>Premium</h3><b class="v">a partir de R$ 790</b>Projeto sob medida e acompanhamento.</div></div>
+<p>Valores ilustrativos.</p></section>
+<section><h2>Nossos trabalhos</h2><div class="g">
+<figure><svg class="art" viewBox="0 0 300 200"><path d="M20 40h125v130H20z" fill="#888"/><path d="M40 60l30 35-12 25 30 40" stroke="#333" stroke-width="5" fill="none"/><path d="M155 40h125v130H155z" fill="#fff"/><path d="M185 105l25 25 45-55" style="stroke:var(--a)" stroke-width="14" fill="none"/></svg><figcaption>Antes e depois</figcaption></figure>
+<figure><svg class="art" viewBox="0 0 300 200"><path d="M150 30h120v100H150z" fill="#fff3"/><use href="#p" x="60" y="45" width="113" height="155"/><path d="M190 50h60v22h-60zM215 72h10v45h-10z" style="fill:var(--a)"/></svg><figcaption>Equipe em ação</figcaption></figure>
+<figure><svg class="art" viewBox="0 0 300 200"><path d="M60 95l90-65 90 65v85H60z" fill="#fff"/><path d="M45 100l105-77 105 77" style="stroke:var(--a)" stroke-width="14" fill="none"/><path d="M130 120h40v60h-40z" style="fill:var(--a)"/></svg><figcaption>Entrega final</figcaption></figure></div></section>
+<section><h2>O que os clientes dizem</h2><div class="g">
+<div class="c">★★★★★<p>“Chegaram no horário e resolveram no mesmo dia.”</p>Cliente exemplo 1</div>
+<div class="c">★★★★★<p>“Orçamento claro, sem surpresa no final.”</p>Cliente exemplo 2</div><div class="c">★★★★★<p>“Equipe educada e cuidadosa. Já indiquei para a família.”</p>Cliente exemplo 3</div></div>
+<p>Depoimentos de demonstração, a substituir por avaliações reais.</p></section>
+<section><h2>Perguntas frequentes</h2><details><summary>O orçamento tem custo?</summary>Não. Você só contrata se concordar com o valor.</details><details><summary>Quando podem me atender?</summary>Indique data e horário no formulário e confirmamos a disponibilidade.</details><details><summary>E se eu não souber qual serviço escolher?</summary>Escolha o Essencial e descreva sua necessidade nas observações.</details></section>
+<section id="orc"><h2>Garanta seu horário: peça o orçamento</h2>
+<form id="f">
+<label>Serviço<select name="s" required><option value="">Selecione</option><option>Essencial</option><option>Completo</option><option>Premium</option></select></label>
+<label>Nome completo<input name="n" required autocomplete="name"></label>
+<label>Telefone com DDD<input name="t" type="tel" required minlength="10"></label>
+<label>E-mail<input name="e" type="email" required></label>
+<label>CPF<input name="c" inputmode="numeric" required maxlength="14"></label>
+<label>Data desejada<input name="d" type="date" required></label>
+<label>Horário aproximado<input name="h" type="time" required></label>
+<label>Observações (opcional)<textarea name="o" rows="3"></textarea></label>
+<label class="ck"><input type="checkbox" required>Autorizo o envio destes dados pelo WhatsApp para fazer o orçamento.</label>
+<button class="btn">Enviar pelo WhatsApp</button>
+</form></section>
+<footer><details><summary class="btn">Ver termos de serviço</summary>
+<h3>1. Orçamento</h3><p>O pedido é gratuito e não gera obrigação de contratação. Os preços do site são estimativas; o valor final depende da avaliação do serviço e vale por 7 dias após o envio.</p>
+<h3>2. Agendamento</h3><p>Data e horário informados são uma preferência e só ficam reservados após confirmação pelo WhatsApp.</p>
+<h3>3. Pagamento</h3><p>Forma, parcelas e eventual sinal são combinados por escrito antes do início. Serviços ou materiais extras só são cobrados com aprovação do cliente.</p>
+<h3>4. Remarcação e cancelamento</h3><p>Pedimos aviso com 24 horas de antecedência. Nas contratações feitas à distância, o cliente pode desistir em até 7 dias, nos termos do art. 49 do Código de Defesa do Consumidor.</p>
+<h3>5. Responsabilidades</h3><p>O cliente informa corretamente os dados e garante acesso ao local. A empresa executa o que foi combinado com zelo e comunica qualquer imprevisto.</p>
+<h3>6. Garantia</h3><p>Vale a garantia legal do Código de Defesa do Consumidor: 30 dias para serviços não duráveis e 90 dias para duráveis, além de garantias extras combinadas por escrito.</p>
+<h3>7. Privacidade e LGPD</h3><p>Nome, telefone, e-mail, CPF e observações são usados para orçar, agendar e atender, e não são vendidos. O envio é feito pelo WhatsApp, sujeito também às regras desse aplicativo. O cliente pode pedir acesso, correção ou exclusão dos dados pelos canais de atendimento.</p>
+<h3>8. Imagens e alterações</h3><p>Fotos do serviço só são divulgadas com autorização. Estes termos podem ser atualizados; vale a versão vigente na data da contratação.</p></details>
+<p>Criado por William Filipe Web Design · <a target="_blank" rel="noopener" href="https://wa.me/5531989707090?text=Ol%C3%A1%20gostaria%20de%20saber%20como%20funciona%20contrata%C3%A7%C3%A3o%20dos%20servi%C3%A7os%3F">31 98970-7090</a></p></footer>
+<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/5531989707090?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20servi%C3%A7os.">Dúvidas? WhatsApp</a>
+<script>
+const NUM='5531989707090',f=document.getElementById('f');
+function st(s){document.documentElement.dataset.s=s}
+const n=new Date();f.d.min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+function cpf(v){v=v.replace(/\D/g,'');if(v.length!=11||/^(\d)\1+$/.test(v))return false;return[9,10].every(l=>{let s=0;for(let i=0;i<l;i++)s+=v[i]*(l+1-i);return(s*10%11)%10==v[l]})}
+f.c.oninput=()=>f.c.setCustomValidity('');
+f.onsubmit=ev=>{ev.preventDefault();
+if(!cpf(f.c.value)){f.c.setCustomValidity('CPF inválido. Confira os números.');f.c.reportValidity();return}
+const m=`Olá! Gostaria de um orçamento.\n\nServiço: ${f.s.value}\nNome: ${f.n.value}\nTelefone: ${f.t.value}\nE-mail: ${f.e.value}\nCPF: ${f.c.value}\nData desejada: ${f.d.value.split('-').reverse().join('/')}\nHorário aproximado: ${f.h.value}\nObservações: ${f.o.value||'nenhuma'}\n\nEssa data e horário estão disponíveis, ou há algo próximo? Aguardo a confirmação.`;
+const u=`https://wa.me/${NUM}?text=${encodeURIComponent(m)}`;
+const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove()};
+</script></body></html>
